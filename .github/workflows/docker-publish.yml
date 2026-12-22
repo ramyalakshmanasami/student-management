@@ -29,4 +29,4 @@ jobs:
           context: .
           file: ./Dockerfile
           push: true
-          tags: ${{ secrets.ramya25021997}}/existing-app:latest
+          tags: ${{ secrets.DOCKERHUB_USERNAME }}/existing-app:latest
